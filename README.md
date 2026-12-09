@@ -2,6 +2,8 @@
 
 Unofficial fan-made Bootstrap 5.3 theme inspired by the neon-on-black look of Bungie's Marathon. Not affiliated with Bungie.
 
+[Preview](https://notreallyintobaseball.github.io/ai-marathon-boostrap-theme/)
+
 ## Use
 
 Load it after Bootstrap and set dark mode on the root element:
